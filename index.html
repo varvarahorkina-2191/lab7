@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор — лабораторная № 7</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="functions.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <p class="eyebrow">Лабораторная работа № 7</p>
+            <h1>Калькулятор</h1>
+            <p class="intro">Четыре действия, дробные числа и скобки.</p>
+        </header>
+
+        <section class="calculator" aria-label="Арифметический калькулятор">
+            <p class="expression" id="expression">Введите выражение</p>
+            <label for="screen">Выражение / результат</label>
+            <input class="screen" id="screen" type="text" placeholder="0" readonly>
+
+            <div class="buttons" id="buttons" aria-label="Кнопки калькулятора">
+                <button class="clear" type="button" aria-label="Очистить">C</button>
+                <button class="bracket" type="button" value="(" aria-label="Открывающая скобка">(</button>
+                <button class="bracket" type="button" value=")" aria-label="Закрывающая скобка">)</button>
+                <button class="operation" type="button" value="/" aria-label="Разделить">÷</button>
+
+                <button class="digit" type="button" value="7">7</button>
+                <button class="digit" type="button" value="8">8</button>
+                <button class="digit" type="button" value="9">9</button>
+                <button class="operation" type="button" value="*" aria-label="Умножить">×</button>
+
+                <button class="digit" type="button" value="4">4</button>
+                <button class="digit" type="button" value="5">5</button>
+                <button class="digit" type="button" value="6">6</button>
+                <button class="operation" type="button" value="-" aria-label="Вычесть">−</button>
+
+                <button class="digit" type="button" value="1">1</button>
+                <button class="digit" type="button" value="2">2</button>
+                <button class="digit" type="button" value="3">3</button>
+                <button class="operation" type="button" value="+" aria-label="Сложить">+</button>
+
+                <button class="digit" type="button" value="0">0</button>
+                <button class="digit" type="button" value="." aria-label="Десятичная точка">.</button>
+                <button class="backspace" type="button" aria-label="Удалить последний символ">⌫</button>
+                <button class="result" type="button" aria-label="Вычислить результат">=</button>
+            </div>
+
+            <p class="hint" id="status" role="status">Нажимайте кнопки. Для дробных чисел используйте точку.</p>
+        </section>
+    </main>
+</body>
+</html>

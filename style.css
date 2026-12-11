@@ -1,0 +1,108 @@
+/* Цвета и шрифты такие же, как в лабораторной № 6. */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #f0e38b;
+    color: #41172a;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+main {
+    width: calc(100% - 40px);
+    max-width: 660px;
+    margin: 52px auto;
+}
+
+header { margin-bottom: 32px; text-align: center; }
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: #79113f;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .04em;
+}
+
+h1 {
+    margin: 0 0 14px;
+    color: #79113f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -.02em;
+}
+
+.intro { margin: 0; color: #644349; }
+
+.calculator {
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 28px;
+    border: 1px solid #d8c570;
+    border-radius: 12px;
+    background: #fffdf5;
+    box-shadow: 0 6px 22px #79113f0d;
+}
+
+.expression {
+    min-height: 24px;
+    margin: 0 0 12px;
+    color: #6b4d4b;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+label { display: block; margin-bottom: 8px; color: #644349; font-size: 14px; }
+
+.screen {
+    width: 100%;
+    min-width: 0;
+    height: 86px;
+    padding: 14px;
+    border: 1px solid #79113f;
+    border-radius: 6px;
+    background: #fff8df;
+    color: #79113f;
+    font: 36px Arial, sans-serif;
+    text-align: right;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 22px;
+}
+
+button {
+    min-width: 0;
+    min-height: 58px;
+    padding: 10px;
+    border: 1px solid #79113f;
+    border-radius: 6px;
+    background: #fff8df;
+    color: #79113f;
+    font: 22px Arial, sans-serif;
+    cursor: pointer;
+}
+
+.operation, .bracket { background: #f8edb3; }
+.clear, .backspace { background: #f8e8e9; }
+button:hover { background: #efdfa0; }
+.result { background: #79113f; color: #fff3b1; }
+.result:hover { background: #590c2e; }
+button:active { transform: translateY(1px); }
+:focus-visible { outline: 3px solid #a43864; outline-offset: 3px; }
+
+.hint { min-height: 42px; margin: 18px 0 0; color: #6b4d4b; font-size: 13px; }
+
+@media (max-width: 440px) {
+    main { width: calc(100% - 28px); margin: 30px auto; }
+    h1 { font-size: 38px; }
+    .calculator { padding: 20px; border-radius: 10px; }
+    .buttons { gap: 8px; }
+    .screen { font-size: 30px; }
+}
